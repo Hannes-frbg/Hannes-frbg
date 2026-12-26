@@ -19,7 +19,7 @@
 
 ### 👨‍💻 Über mich (About Me)
 
-Ich bin Hannes (<!-- AGE -->15<!-- /AGE -->) und baue in meiner Freizeit mein eigenes **Enterprise-grade Proxmox Homelab** auf, automatisiere Server-Infrastrukturen mit **GitOps, Ansible & Terraform** und entwickle moderne Microservices und Security-Gateways in **Node.js**, **Python**, **Java** und **Swift** (iOS).
+Ich bin Hannes (<!-- AGE -->16<!-- /AGE -->) und baue in meiner Freizeit mein eigenes **Enterprise-grade Proxmox Homelab** auf, automatisiere Server-Infrastrukturen mit **GitOps, Ansible & Terraform** und entwickle moderne Microservices und Security-Gateways in **Node.js**, **Python**, **Java** und **Swift** (iOS).
 
 ---
 
